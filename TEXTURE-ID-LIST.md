@@ -1,12 +1,13 @@
 ID LIST:
+1. VOLTORB
+2. FROG
+3. GOLDEN CHICKEN
+4. PIDGEOT
+5. MAGIKARP
+6. OWL
+7. WHITE TURKEY
+8. BLACK TURKEY
+9. BEE
+10. TURTLE
 
-1]
-2]
-3]
-4]
-5]
-6]
-7]
-8]
-9]
-10]
+Example: /pet create Test 9
