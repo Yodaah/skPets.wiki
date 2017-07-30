@@ -8,8 +8,8 @@ ID LIST:
 7. WHITE TURKEY
 8. BLACK TURKEY
 9. BEE
-10. TURTLE
-11. ALIEN
-12. BB-8
+ 10. TURTLE
+ 11. ALIEN
+ 12. BB-8
 
 Example: /pet create Test 9
