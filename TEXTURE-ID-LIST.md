@@ -44,4 +44,11 @@ ID LIST:
 42. DOGE
 43. GOOMBA
 
+CLASS: Mobs
+1. BLAZE
+2. CAVE SPIDER
+3. GHAST
+4. PIGZOMBIE
+5. ENDERMAN
+
 Example: /pet create AwesomePet Characters 1
