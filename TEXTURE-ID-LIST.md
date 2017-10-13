@@ -52,4 +52,12 @@ ID LIST:
 4. PIGZOMBIE
 5. ENDERMAN
 
+CLASS: Halloween
+ID LIST:
+1. GHOST
+2. PUMPKIN
+3. Jack O'Lantern
+4. DEMON
+5. EVIL STEVE
+
 Example: /pet create AwesomePet Characters 1
